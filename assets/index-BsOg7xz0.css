@@ -5,3 +5,6 @@
 
 @media (max-width:400px){#copy span{display:none}}
 @media (max-width:760px) and (max-height:700px){.card .photo img{height:110px;width:100%;object-fit:cover}.card li.badge{font-size:.75rem}.card p{font-size:.85rem;line-height:1.35}.card h2{font-size:1.05rem}.card .also{margin-top:.6rem;padding-top:.6rem}}
+
+@media (max-width:400px){#copy span{display:none}}
+@media (max-width:760px) and (max-height:700px){.card .photo img{height:110px;width:100%;object-fit:cover}.card li.badge{font-size:.75rem}.card p{font-size:.85rem;line-height:1.35}.card h2{font-size:1.05rem}.card .also{margin-top:.6rem;padding-top:.6rem}}
