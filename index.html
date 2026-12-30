@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AHR Trucking LLC | Refrigerated Transportation, Reading, PA</title>
-<meta name="description" content="AHR Trucking LLC hauls frozen goods, refrigerated food, meat, produce and beverages, warehouse to warehouse, across the USA, Canada and Mexico. Based in Reading, PA. Call (610) 568-6155.">
+<meta name="description" content="AHR Trucking LLC hauls frozen goods, refrigerated food, meat, produce and beverages, warehouse to warehouse, across the USA. Based in Reading, PA. Call (610) 568-6155.">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AHR Trucking LLC">
@@ -25,12 +25,12 @@
 "description":"Refrigerated transportation and warehousing, warehouse to warehouse. Frozen goods, refrigerated food, meat, produce and beverages.",
 "telephone":"+1-610-568-6155","email":"ahrtrucking@yahoo.com",
 "address":{"@type":"PostalAddress","addressLocality":"Reading","addressRegion":"PA","addressCountry":"US"},
-"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"Canada"},{"@type":"Country","name":"Mexico"}],
+"areaServed":[{"@type":"Country","name":"United States"}],
 "identifier":[{"@type":"PropertyValue","propertyID":"USDOT","value":"3752855"},{"@type":"PropertyValue","propertyID":"MC","value":"1332917"}]}
 </script>
 <script>document.documentElement.classList.add('js')</script>
-  <script type="module" crossorigin src="./assets/index-CbJa3u2S.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BsOg7xz0.css">
+  <script type="module" crossorigin src="./assets/index-QA3oi1ks.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Xzx2O0Zi.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><!-- Lucide icons, ISC license -->
@@ -77,8 +77,10 @@
       </div>
     </section>
     <section class="card" id="panel-coverage" role="tabpanel" aria-labelledby="tab-coverage" tabindex="-1">
-      <h2>USA, Canada and Mexico</h2>
-      <p>We serve all of the USA, Canada and Mexico. Based in Reading, PA.</p>
+      <h2>Coast to coast, all across the USA</h2>
+      <p>Based in Reading, PA. <span class="tip-3d">Tap the map or pick a state.</span><span class="tip-flat">Pick a state.</span></p>
+      <div class="state-pick"><select id="state" aria-label="Delivery state"><option value="">Where is your load going?</option><option>Alabama</option><option>Arizona</option><option>Arkansas</option><option>California</option><option>Colorado</option><option>Connecticut</option><option>Delaware</option><option>District of Columbia</option><option>Florida</option><option>Georgia</option><option>Idaho</option><option>Illinois</option><option>Indiana</option><option>Iowa</option><option>Kansas</option><option>Kentucky</option><option>Louisiana</option><option>Maine</option><option>Maryland</option><option>Massachusetts</option><option>Michigan</option><option>Minnesota</option><option>Mississippi</option><option>Missouri</option><option>Montana</option><option>Nebraska</option><option>Nevada</option><option>New Hampshire</option><option>New Jersey</option><option>New Mexico</option><option>New York</option><option>North Carolina</option><option>North Dakota</option><option>Ohio</option><option>Oklahoma</option><option>Oregon</option><option>Pennsylvania</option><option>Rhode Island</option><option>South Carolina</option><option>South Dakota</option><option>Tennessee</option><option>Texas</option><option>Utah</option><option>Vermont</option><option>Virginia</option><option>Washington</option><option>West Virginia</option><option>Wisconsin</option><option>Wyoming</option></select><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></div>
+      <a class="state-call" href="tel:+16105686155"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span><b id="state-answer" aria-live="polite">Talk to us about your load</b><small>Call (610) 568-6155</small></span></a>
     </section>
     <section class="card" id="panel-contact" role="tabpanel" aria-labelledby="tab-contact" tabindex="-1">
       <h2>Tell us your pickup, delivery, product and date.</h2>
@@ -104,5 +106,7 @@
 
 <ol class="toaster" id="toaster"></ol>
 
+<script>{const s=document.getElementById('state'),a=document.getElementById('state-answer'),say=n=>{a.textContent=n?'Yes, we deliver to '+(n==='District of Columbia'?'Washington, DC':n):'Talk to us about your load'};
+s.addEventListener('change',()=>{say(s.value);dispatchEvent(new CustomEvent('usa:choose',{detail:s.value}))});addEventListener('usa:state',e=>{s.value=e.detail;say(e.detail)})}</script>
 </body>
 </html>
